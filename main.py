@@ -19,7 +19,7 @@ OMDB_IMG_500 = "https://image.omdb.org/t/p/w500"
 
 if not OMDB_API_KEY:
     raise RuntimeError(
-        "OMDB_API_KEY missing. Put it in .env as OMDB_API_KEY=6870c8ce")
+        "OMDB_API_KEY missing. Put it in .env as OMDB_API_KEY= YOUR API KEY")
 
 
 app = FastAPI(title="Movie Recommender API", version="3.0")
